@@ -53,7 +53,7 @@ export const SITE_CONTENT: SiteContent = {
     },
     {
       name: "自然主義的仏教 (Naturalistic Buddhism）",
-      summary: "ギル・フロンズダールによる、ブッダの初期教義に対する現代的かつ緻密に論考された解釈に基づく実践。同センターにおける彼のメディアプレゼンテーションやその他のサービスへのリンクを提供しています。",
+      summary: "ギル・フロンスダルによる、ブッダの初期教義に対する超自然性を排した解釈に基づく実践。カリフォルニアにある同センターでのメディアプレゼンテーションやその他のサービスへのリンクを提供しています。",
       image: "/gil.png",
       links: [
         { text: "インサイト・センター（英語）", href: "https://www.insightmeditationcenter.org/" },
@@ -80,7 +80,7 @@ export const SITE_CONTENT: SiteContent = {
     },
     {
       name: "世俗仏教伝統 (Secular Buddhist Tradition / SBT）",
-      summary: "テンジン・パルパ尊師による瞑想センターのネットワーク。宗教的な権威、教条（ドグマ）、儀礼から離れ、倫理と相互理解へと向かうことに焦点を当てています。",
+      summary: "テンジン・タルパ師による瞑想センターのネットワーク。宗教的な権威、教条（ドグマ）、儀礼から離れ、倫理と相互理解へと向かうことに焦点を当てています。",
       image: "/sbt.png",
       links: [
         { text: "SBTを訪問（英語）", href: "https://sbtonline.org/" },
@@ -88,12 +88,12 @@ export const SITE_CONTENT: SiteContent = {
       ]
     },
    {
-      name: "基本参考資料 <span style='font-size: 0.875rem; color: #a3a3a3; font-weight: normal; margin-left: 0.5rem;'>（第1リンクを除く以下はすべて英語文献）</span>",
+      name: "基本参考資料 ",
       summary: "",
       image: "/book.png",
       links: [
-        { text: "世俗仏教のウィキペディア記事", href: "https://ja.wikipedia.org/wiki/%E4%B8%96%E4%BF%97%E4%BB%8F%E6%95%99" },
-        { text: "法華経に基づく世俗仏教（論文）", href: "https://drive.google.com/file/d/1EbT7dTw_JnYhhgHWqYkxFkElyvI42bVW/view?usp=drive_link" },
+        { text: "世俗仏教のウィキペディア記事 （日本語）", href: "https://ja.wikipedia.org/wiki/%E4%B8%96%E4%BF%97%E4%BB%8F%E6%95%99" },
+        { text: "法華経に基づく世俗仏教（日本語）", href: "https://drive.google.com/file/d/1EbT7dTw_JnYhhgHWqYkxFkElyvI42bVW/view?usp=drive_link" },
         { text: "スティーブン・バチェラー論文：「世俗仏教」", href: "https://www.globalbuddhism.org/article/view/1189/1024" },
         { text: "ウィントン・ヒギンズ：「世俗仏教の到来」", href: "https://www.globalbuddhism.org/article/view/1188/1023" },
         { text: "ギル・フロンズダール論文：「自然主義的仏教」", href: "https://www.insightmeditationcenter.org/books-articles/natural-buddhism/" },
