@@ -29,7 +29,7 @@ export const SITE_CONTENT: SiteContent = {
       summary: "法華経のクライマックスである「久遠実成の仏（永遠のブッダ）」の開顕を、内在に根ざした普遍的倫理として再解釈し、それに対応する世俗的実践のための祈りを紹介しています。",
       image: "/lotus.png",
       links: [
-        { text: "世俗法華経ウェブサイト", href: "https://sezoku-hokke.vercel.app/" }
+        { text: "世俗法華ウェブサイト", href: "https://sezoku-hokke.vercel.app/" }
       ]
     },
      {
@@ -97,7 +97,7 @@ export const SITE_CONTENT: SiteContent = {
         { text: "スティーブン・バチェラー論文：「世俗仏教」", href: "https://www.globalbuddhism.org/article/view/1189/1024" },
         { text: "ウィントン・ヒギンズ：「世俗仏教の到来」", href: "https://www.globalbuddhism.org/article/view/1188/1023" },
         { text: "ギル・フロンスダル論文：「自然主義的仏教」", href: "https://www.insightmeditationcenter.org/books-articles/natural-buddhism/" },
-        { text: "聖職者によるギル・フロンスダルへのインタビュー動画", href: "https://www.youtube.com/watch?v=CvFMx_HZ_nc" },
+        { text: "若い僧侶によるギル・フロンスダルへのインタビュー動画", href: "https://www.youtube.com/watch?v=CvFMx_HZ_nc" },
         { text: "ダグ・スミスによる解説：アンベードカル博士の世俗仏教", href: "https://www.youtube.com/watch?v=qlH_qieCgCA" },
         { text: "ノア・ラシェータ記事：「私たちはみな下流にいる」", href: "https://secularbuddhistnetwork.org/were-all-downstream/" },
         { text: "SBTによる世俗仏教入門ガイド", href: "https://drive.google.com/file/d/1Dkaz8yHsuKKIjDwhTRFRn8CgEXCYaUMW/view" }
