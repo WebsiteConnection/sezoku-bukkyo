@@ -25,7 +25,7 @@ export const SITE_CONTENT: SiteContent = {
   },
   sites: [
      {
-      name: "法華伝統における世俗仏教",
+      name: "法華伝統における世俗仏教 （日本語）",
       summary: "法華経のクライマックスである「久遠実成の仏（永遠のブッダ）」の開顕を、内在に根ざした普遍的倫理として再解釈し、それに対応する世俗的実践のための祈りを紹介しています。",
       image: "/lotus.png",
       links: [
